@@ -1,0 +1,26 @@
+body {
+    font-family: 'Georgia', serif;
+    background-color: #f8f5f2;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+header {
+    text-align: center;
+    border-bottom: 2px solid #c19a6b;
+    margin-bottom: 30px;
+}
+h1 {
+    color: #5a3921;
+}
+.menu-category {
+    background-color: #fff;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 800px;
+}
+.menu-category h3 {
+    color: #c19a6b;
+    border-bottom: 1px dashed #c19a6b;
+}
